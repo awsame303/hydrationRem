@@ -1,0 +1,12 @@
+.classpath
+.idea/
+.github/
+.gradle
+.project
+.settings/
+
+bin
+build
+nbactions.xml
+nb-configuration.xml
+nbproject/
